@@ -1,7 +1,7 @@
 
 # Applied AI Solutions for Business and Technology<br>
 
-**Your Name**<br>
+**Name: Sasank Jalari**<br>
 
 ## Reflection Section<br>
 
